@@ -4,6 +4,7 @@ import Countdown from './Countdown'
 import RSVPCard from './RSVPCard'
 import VenueSection from './VenueSection'
 import ProgramSection from './ProgramSection'
+import PhotoShare from './PhotoShare'
 import './InviteScreen.css'
 
 function useScrollReveal() {
@@ -180,6 +181,13 @@ export default function InviteScreen({ musicPlaying, onToggleMusic }) {
       {/* ── RSVP ─────────────────────────────── */}
       <div className="reveal">
         <RSVPCard dark={dark} tableImg={tableSetup} />
+      </div>
+
+      <div className="ornament reveal">✦ ✦ ✦</div>
+
+      {/* ── PHOTO SHARE ──────────────────────── */}
+      <div className="reveal">
+        <PhotoShare dark={dark} />
       </div>
 
       <div className="ornament reveal">✦ ✦ ✦</div>
